@@ -1,0 +1,6 @@
+{
+  "name": "Recast",
+  "description": "Turn rough notes, articles, and transcripts into clean LinkedIn posts, X threads, and short summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
